@@ -7,7 +7,7 @@ OUT_DIR = "data/pages"
 def extract_pages():
 os.makedirs(OUT_DIR, exist_ok=True)
 
-```
+
 pdf = pdfium.PdfDocument(PDF_PATH)
 
 print(f"Found {len(pdf)} pages")
@@ -29,7 +29,8 @@ for i in range(len(pdf)):
     print(f"Saved {output_file}")
 
 print("Done")
-```
+
 
 if **name** == "**main**":
 extract_pages()
+
